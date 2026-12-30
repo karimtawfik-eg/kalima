@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karimtawfik-eg.github.io/kalima/sitemap.xml
